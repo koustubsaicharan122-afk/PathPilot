@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PathPilot</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">🚀 PathPilot</nav>
+
+  <div class="container">
+
+    <!-- INPUT CARD -->
+    <div class="card fade-in">
+      <h2>Find Your Career Path</h2>
+
+      <input id="interest" placeholder="Interest (Data, Web, AI)" />
+      <input id="skills" placeholder="Current Skills" />
+      <input id="goal" placeholder="Career Goal" />
+
+      <button onclick="generatePath()">Generate Path</button>
+    </div>
+
+    <!-- OUTPUT GRID -->
+    <div class="grid">
+
+      <div class="card slide-up">
+        <h3>📍 Roadmap</h3>
+        <ul id="roadmap"></ul>
+      </div>
+
+      <div class="card slide-up">
+        <h3>📊 Progress</h3>
+        <canvas id="progressChart"></canvas>
+      </div>
+
+      <div class="card slide-up">
+        <h3>🧠 Career Graph</h3>
+        <div id="graph"></div>
+      </div>
+
+      <div class="card slide-up">
+        <h3>🤖 Why this path?</h3>
+        <p id="aiReason"></p>
+      </div>
+
+      <div class="card slide-up">
+        <h3>📚 Learning Resources</h3>
+        <h4>Books</h4>
+        <ul id="bookList"></ul>
+        <h4>Videos</h4>
+        <ul id="videoList"></ul>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
